@@ -1,3 +1,77 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import "tailwindcss";
+/* Same letter widths as Calibri, for devices without it (Android, Mac) */
+@import "@fontsource/carlito/400.css";
+@import "@fontsource/carlito/700.css";
+
+/* Computers, and tablets and phones held sideways: two columns. Held upright: one below the other */
+@custom-variant side (@media (orientation: landscape) and (width >= 35rem));
+
+:root, [data-theme='light'] {
+  --page: #f4f5f7; --surface: #ffffff; --subtle: #f8f9fa; --line: #d9dde3;
+  --ink: #1c2026; --muted: #5a6370; --field: #ffffff;
+  --brand: #c8102e; --brand-strong: #a50d26; --brand-soft: #fdecef; --brand-ink: #b00e28;
+  --ok: #17703f; --bad: #b42318; --busy: #475467;
+  color-scheme: light;
+}
+
+[data-theme='dark'] {
+  --page: #14161a; --surface: #1e2126; --subtle: #252930; --line: #3a404a;
+  --ink: #f1f3f5; --muted: #a9b1bd; --field: #17191d;
+  --brand: #c8102e; --brand-strong: #dc2040; --brand-soft: #3a1c22; --brand-ink: #ff8f9b;
+  --ok: #5fd392; --bad: #ff9a8f; --busy: #c3cad4;
+  color-scheme: dark;
+}
+
+[data-theme='blue'] {
+  --page: #eef4fa; --surface: #ffffff; --subtle: #f4f8fc; --line: #cddbe9;
+  --ink: #14212e; --muted: #4f6174; --field: #ffffff;
+  --brand: #0b63a8; --brand-strong: #084c82; --brand-soft: #e2effa; --brand-ink: #0a5a99;
+  --ok: #17703f; --bad: #b42318; --busy: #475467;
+  color-scheme: light;
+}
+
+[data-theme='green'] {
+  --page: #eff6f1; --surface: #ffffff; --subtle: #f5faf6; --line: #cbdfd2;
+  --ink: #15241b; --muted: #50655a; --field: #ffffff;
+  --brand: #1a7343; --brand-strong: #125a33; --brand-soft: #e1f3e8; --brand-ink: #17683c;
+  --ok: #17703f; --bad: #b42318; --busy: #475467;
+  color-scheme: light;
+}
+
+[data-theme='purple'] {
+  --page: #f5f1fa; --surface: #ffffff; --subtle: #f9f6fd; --line: #dcd1ea;
+  --ink: #221a2e; --muted: #61566f; --field: #ffffff;
+  --brand: #6b3fa0; --brand-strong: #543081; --brand-soft: #f0e8fa; --brand-ink: #623894;
+  --ok: #17703f; --bad: #b42318; --busy: #475467;
+  color-scheme: light;
+}
+
+[data-theme='midnight'] {
+  --page: #0e1626; --surface: #172238; --subtle: #1e2b45; --line: #33425f;
+  --ink: #eef3fb; --muted: #a5b4cb; --field: #111b2e;
+  --brand: #2a68c8; --brand-strong: #2f70d2; --brand-soft: #1d3560; --brand-ink: #8fbcff;
+  --ok: #5fd392; --bad: #ff9a8f; --busy: #c3cad4;
+  color-scheme: dark;
+}
+
+@theme inline {
+  --color-page: var(--page);
+  --color-surface: var(--surface);
+  --color-subtle: var(--subtle);
+  --color-line: var(--line);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-field: var(--field);
+  --color-brand: var(--brand);
+  --color-brand-strong: var(--brand-strong);
+  --color-brand-soft: var(--brand-soft);
+  --color-brand-ink: var(--brand-ink);
+  --color-ok: var(--ok);
+  --color-bad: var(--bad);
+  --color-busy: var(--busy);
+  --font-sans: Calibri, Carlito, sans-serif;
+}
+
+html { font-size: 17px; } /* Calibri reads small at 16px */
+body { background: var(--page); color: var(--ink); }
+button:not(:disabled) { cursor: pointer; }

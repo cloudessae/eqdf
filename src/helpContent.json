@@ -1,0 +1,726 @@
+{
+ "BU": {
+  "need": [
+   "FG Code and serial number of the machine",
+   "Customer and installation address",
+   "Purchase order and quotation numbers",
+   "Site temperature and humidity",
+   "Names and designations for review and approval"
+  ],
+  "steps": [
+   {
+    "title": "Log in",
+    "blocks": [
+     {
+      "p": "Open <b>https://eqdf.vercel.app</b> in a browser, or open the EQDF app on an Android phone."
+     },
+     {
+      "ol": [
+       "Choose <b>BU Login</b>.",
+       "Enter your registered mail ID and press <b>Send OTP</b>.",
+       "Enter the 6-digit OTP from your mail and press <b>Verify & Login</b>. The OTP is valid for 5 minutes."
+      ]
+     },
+     {
+      "img": "BU-login",
+      "alt": "Login page with BU Login chosen"
+     },
+     {
+      "p": "<b>With a password:</b> press <b>Login using password</b>, enter your mail ID and password, then press <b>Login</b>. To create a password, log in once with an OTP, open your account at the top right and choose <b>Create password</b>."
+     },
+     {
+      "note": "After login, check that your login type and name show below “EQDF Portal” at the top left."
+     }
+    ]
+   },
+   {
+    "title": "Enter the customer and installation details",
+    "blocks": [
+     {
+      "ol": [
+       "In <b>Product Details</b>, enter the <b>FG Code</b>, <b>Serial Number</b> and <b>Equipment ID</b>.",
+       "In <b>Customer Details</b>, enter the name, mail ID, phone numbers and address.",
+       "In <b>Installation Location Details</b>, tick <b>Same as customer details</b> if the machine is installed at the same address. Otherwise enter the installation address.",
+       "Enter the <b>Department / Room</b>."
+      ]
+     },
+     {
+      "img": "BU-customer",
+      "alt": "Customer Data tab"
+     },
+     {
+      "img": "install",
+      "alt": "Installation Location Details"
+     }
+    ]
+   },
+   {
+    "title": "Enter the DQ details",
+    "blocks": [
+     {
+      "ol": [
+       "Open the <b>DQ</b> tab.",
+       "Enter the accessory code, additional requirement, status, and the purchase order and quotation numbers.",
+       "Choose the equipment type and model, and enter the firmware version and accessories.",
+       "Enter the SOP title, reference number and any comments."
+      ]
+     },
+     {
+      "img": "BU-dq",
+      "alt": "DQ tab"
+     }
+    ]
+   },
+   {
+    "title": "Enter the IQ details",
+    "blocks": [
+     {
+      "ol": [
+       "Open the <b>IQ</b> tab.",
+       "Enter the site temperature (°C) and humidity (%RH)."
+      ]
+     },
+     {
+      "img": "iq",
+      "alt": "IQ tab"
+     }
+    ]
+   },
+   {
+    "title": "Enter the review and approval names",
+    "blocks": [
+     {
+      "ol": [
+       "Open the <b>Review and Approval</b> tab.",
+       "Enter the name and designation for <b>Prepared By</b> (Essae), <b>Reviewed By</b> and <b>Approved By</b> (customer)."
+      ]
+     },
+     {
+      "img": "approval",
+      "alt": "Review and Approval tab"
+     }
+    ]
+   },
+   {
+    "title": "Download a draft copy",
+    "blocks": [
+     {
+      "p": "Use the draft to show the customer all six documents before the final issue. It is marked “Specimen”."
+     },
+     {
+      "ol": [
+       "Open the <b>Draft</b> tab and press <b>Download Draft Copy</b>.",
+       "Wait a minute or two and keep the page open.",
+       "Ask the customer to write remarks and sign on the last page."
+      ]
+     },
+     {
+      "img": "draft-notabs",
+      "alt": "Draft tab"
+     }
+    ]
+   },
+   {
+    "title": "Generate the documents",
+    "blocks": [
+     {
+      "ol": [
+       "Under <b>Select Documents to Generate</b>, select the documents you need: <b>DQ</b>, <b>IQ</b> or both.",
+       "Press <b>Download Selected</b> and wait until “Documents Saved Successfully” appears.",
+       "Open the downloaded file and check it. One document downloads as a PDF, and two or more as a ZIP file."
+      ]
+     },
+     {
+      "img": "BU-select",
+      "alt": "Selecting documents"
+     },
+     {
+      "note": "In the Android app, a share screen opens. Choose where to save or send the file."
+     }
+    ]
+   },
+   {
+    "title": "Email the documents",
+    "blocks": [
+     {
+      "ol": [
+       "After the download, check the address in <b>To</b>. You can enter up to 5 addresses, separated by commas.",
+       "Check the subject and message, then press <b>Review Email</b>.",
+       "Check the details once more and press <b>Send Now</b>."
+      ]
+     },
+     {
+      "img": "email-confirm",
+      "alt": "Last check before sending (example)"
+     },
+     {
+      "note": "An email cannot be called back. Check the address and the documents before you press <b>Send Now</b>."
+     }
+    ]
+   },
+   {
+    "title": "Finish",
+    "blocks": [
+     {
+      "ol": [
+       "Press <b>Start New Entry</b> for the next machine. This logs you out, so log in again.",
+       "If you have finished, open your account at the top right and press <b>Logout</b>."
+      ]
+     },
+     {
+      "note": "Everything typed on the page is cleared when you log out. Download all the documents you need first."
+     }
+    ]
+   }
+  ],
+  "trouble": [
+   [
+    "No OTP mail arrives",
+    "Check the spam folder. Wait a minute, then press <b>Resend OTP</b>. After 6 requests, wait an hour or use your password."
+   ],
+   [
+    "“Too many wrong attempts”",
+    "Ask for a new OTP. With a password, wait 15 minutes or log in using OTP."
+   ],
+   [
+    "“This account must use … Login”",
+    "Choose the login type named in the message."
+   ],
+   [
+    "“No account found for this mail ID”",
+    "Check the spelling. If it is correct, ask HO to add you."
+   ],
+   [
+    "“Check the FG Code”",
+    "Enter 8 to 18 characters, without spaces."
+   ],
+   [
+    "“Your session has expired”",
+    "Log in again. A login lasts up to 6 hours."
+   ]
+  ]
+ },
+ "MFG": {
+  "need": [
+   "Invoice number, or the FG Code and serial number",
+   "Customer and installation address",
+   "Equipment type, model, firmware version and accessories",
+   "Certificate numbers and dates, and the files to attach"
+  ],
+  "steps": [
+   {
+    "title": "Log in",
+    "blocks": [
+     {
+      "p": "Open <b>https://eqdf.vercel.app</b> in a browser, or open the EQDF app on an Android phone."
+     },
+     {
+      "ol": [
+       "Choose <b>MFG Login</b>.",
+       "Enter your registered mail ID and press <b>Send OTP</b>.",
+       "Enter the 6-digit OTP from your mail and press <b>Verify & Login</b>. The OTP is valid for 5 minutes."
+      ]
+     },
+     {
+      "img": "MFG-login",
+      "alt": "Login page with MFG Login chosen"
+     },
+     {
+      "p": "<b>With a password:</b> press <b>Login using password</b>, enter your mail ID and password, then press <b>Login</b>. To create a password, log in once with an OTP, open your account at the top right and choose <b>Create password</b>."
+     },
+     {
+      "note": "After login, check that your login type and name show below “EQDF Portal” at the top left."
+     }
+    ]
+   },
+   {
+    "title": "Get the machine from the invoice",
+    "blocks": [
+     {
+      "ol": [
+       "In <b>Customer Data</b>, enter the <b>Invoice Number</b> and press <b>Get Details</b>.",
+       "If the invoice has several machines, choose the right one from the list.",
+       "Check the FG Code, Serial Number and Customer Name that are filled in. Correct them if needed.",
+       "Enter the <b>Equipment ID</b>."
+      ]
+     },
+     {
+      "img": "MFG-invoice",
+      "alt": "Details filled in from the invoice number"
+     },
+     {
+      "img": "invoice-many",
+      "alt": "An invoice with more than one machine"
+     },
+     {
+      "note": "If the invoice is not found, enter the FG Code and Serial Number by hand. The FG Code must be 8 to 18 characters, without spaces."
+     }
+    ]
+   },
+   {
+    "title": "Enter the customer and installation details",
+    "blocks": [
+     {
+      "ol": [
+       "In <b>Customer Details</b>, enter the name, mail ID, phone numbers and address.",
+       "In <b>Installation Location Details</b>, tick <b>Same as customer details</b> if the machine is installed at the same address. Otherwise enter the installation address.",
+       "Enter the <b>Department / Room</b>."
+      ]
+     },
+     {
+      "img": "install",
+      "alt": "Installation Location Details"
+     }
+    ]
+   },
+   {
+    "title": "Enter the machine details",
+    "blocks": [
+     {
+      "p": "Open the <b>Machine Details</b> tab."
+     },
+     {
+      "ol": [
+       "Choose the <b>Equipment Type</b> and <b>Model</b>, and enter the <b>Firmware Version</b>.",
+       "Enter the details of up to two accessories. Leave them empty if there are none."
+      ]
+     },
+     {
+      "img": "machine",
+      "alt": "Machine Details tab"
+     }
+    ]
+   },
+   {
+    "title": "Fill in the Appendices and attach certificates",
+    "blocks": [
+     {
+      "ol": [
+       "Open the <b>Appendices</b> tab and enter <b>Recorded By</b>.",
+       "Enter the certificate details in each section that applies. A new row appears when you fill in the last one.",
+       "To attach a certificate, press <b>Choose file</b> in its <b>Attachment</b> column and select the file.",
+       "To change a file, press <b>Remove</b> and choose another."
+      ]
+     },
+     {
+      "img": "appendices-notabs",
+      "alt": "Certificate rows with an attached file"
+     },
+     {
+      "ul": [
+       "Files can be PDF, JPG or PNG, up to 5 MB each and 10 MB together.",
+       "Password-protected or damaged PDFs are refused.",
+       "Attached files are added behind the Appendices PDF. Their links are saved in the <b>Log and Notification</b> tab of the Google Sheet.",
+       "Anything left empty prints as a blank line to fill in by hand. Signatures are always done by hand."
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Generate the documents",
+    "blocks": [
+     {
+      "ol": [
+       "Under <b>Select Documents to Generate</b>, select the documents you need: <b>OQ</b>, <b>PQ</b>, <b>Introduction</b> or <b>Appendices</b>.",
+       "Press <b>Download Selected</b> and wait until “Documents Saved Successfully” appears.",
+       "Open the downloaded file and check it. One document downloads as a PDF, and two or more as a ZIP file."
+      ]
+     },
+     {
+      "img": "MFG-select",
+      "alt": "Selecting documents"
+     },
+     {
+      "note": "In the Android app, a share screen opens. Choose where to save or send the file."
+     }
+    ]
+   },
+   {
+    "title": "Email the documents",
+    "blocks": [
+     {
+      "ol": [
+       "After the download, check the address in <b>To</b>. You can enter up to 5 addresses, separated by commas.",
+       "Check the subject and message, then press <b>Review Email</b>.",
+       "Check the details once more and press <b>Send Now</b>."
+      ]
+     },
+     {
+      "img": "email-confirm",
+      "alt": "Last check before sending (example)"
+     },
+     {
+      "note": "An email cannot be called back. Check the address and the documents before you press <b>Send Now</b>."
+     }
+    ]
+   },
+   {
+    "title": "Finish",
+    "blocks": [
+     {
+      "ol": [
+       "Press <b>Start New Entry</b> for the next machine. This logs you out, so log in again.",
+       "If you have finished, open your account at the top right and press <b>Logout</b>."
+      ]
+     },
+     {
+      "note": "Everything typed on the page is cleared when you log out. Download all the documents you need first."
+     }
+    ]
+   }
+  ],
+  "trouble": [
+   [
+    "No OTP mail arrives",
+    "Check the spam folder. Wait a minute, then press <b>Resend OTP</b>. After 6 requests, wait an hour or use your password."
+   ],
+   [
+    "“Too many wrong attempts”",
+    "Ask for a new OTP. With a password, wait 15 minutes or log in using OTP."
+   ],
+   [
+    "“This account must use … Login”",
+    "Choose the login type named in the message."
+   ],
+   [
+    "“No account found for this mail ID”",
+    "Check the spelling. If it is correct, ask HO to add you."
+   ],
+   [
+    "“Check the FG Code”",
+    "Enter 8 to 18 characters, without spaces."
+   ],
+   [
+    "“Your session has expired”",
+    "Log in again. A login lasts up to 6 hours."
+   ],
+   [
+    "Invoice “is not in the Invoice Details tab”",
+    "Check the number. If it is correct, ask HO to add it, or enter the details by hand."
+   ],
+   [
+    "A file is refused",
+    "Use a PDF, JPG or PNG under 5 MB that has no password."
+   ]
+  ]
+ },
+ "HO": {
+  "need": [
+   "Invoice number, or the FG Code and serial number",
+   "Customer and installation address",
+   "Machine, accessory and SOP details",
+   "Certificate details and files to attach",
+   "Names and designations for review and approval"
+  ],
+  "steps": [
+   {
+    "title": "Log in",
+    "blocks": [
+     {
+      "p": "Open <b>https://eqdf.vercel.app</b> in a browser, or open the EQDF app on an Android phone."
+     },
+     {
+      "ol": [
+       "Choose <b>HO Login</b>.",
+       "Enter your registered mail ID and press <b>Send OTP</b>.",
+       "Enter the 6-digit OTP from your mail and press <b>Verify & Login</b>. The OTP is valid for 5 minutes."
+      ]
+     },
+     {
+      "img": "HO-login",
+      "alt": "Login page with HO Login chosen"
+     },
+     {
+      "p": "<b>With a password:</b> press <b>Login using password</b>, enter your mail ID and password, then press <b>Login</b>. To create a password, log in once with an OTP, open your account at the top right and choose <b>Create password</b>."
+     },
+     {
+      "note": "After login, check that your login type and name show below “EQDF Portal” at the top left."
+     }
+    ]
+   },
+   {
+    "title": "Get the machine from the invoice",
+    "blocks": [
+     {
+      "ol": [
+       "In <b>Customer Data</b>, enter the <b>Invoice Number</b> and press <b>Get Details</b>.",
+       "If the invoice has several machines, choose the right one from the list.",
+       "Check the FG Code, Serial Number and Customer Name that are filled in. Correct them if needed.",
+       "Enter the <b>Equipment ID</b>."
+      ]
+     },
+     {
+      "img": "HO-invoice",
+      "alt": "Details filled in from the invoice number"
+     },
+     {
+      "note": "If the invoice is not found, enter the FG Code and Serial Number by hand. The FG Code must be 8 to 18 characters, without spaces."
+     }
+    ]
+   },
+   {
+    "title": "Enter the customer and installation details",
+    "blocks": [
+     {
+      "ol": [
+       "In <b>Customer Details</b>, enter the name, mail ID, phone numbers and address.",
+       "In <b>Installation Location Details</b>, tick <b>Same as customer details</b> if the machine is installed at the same address. Otherwise enter the installation address.",
+       "Enter the <b>Department / Room</b>."
+      ]
+     },
+     {
+      "img": "install",
+      "alt": "Installation Location Details"
+     }
+    ]
+   },
+   {
+    "title": "Enter the machine and document details",
+    "blocks": [
+     {
+      "ol": [
+       "In <b>Machine Details</b>, choose the equipment type and model, and enter the firmware version and accessories.",
+       "In <b>DQ</b>, enter the accessory code, additional requirement, status, and the purchase order and quotation numbers.",
+       "In <b>IQ</b>, enter the site temperature and humidity.",
+       "In <b>Introduction</b>, enter the SOP title, reference number and comments."
+      ]
+     },
+     {
+      "img": "HO-intro",
+      "alt": "Introduction tab"
+     }
+    ]
+   },
+   {
+    "title": "Fill in the Appendices and attach certificates",
+    "blocks": [
+     {
+      "ol": [
+       "Open the <b>Appendices</b> tab and enter <b>Recorded By</b>.",
+       "Enter the certificate details in each section that applies. A new row appears when you fill in the last one.",
+       "To attach a certificate, press <b>Choose file</b> in its <b>Attachment</b> column and select the file.",
+       "To change a file, press <b>Remove</b> and choose another."
+      ]
+     },
+     {
+      "img": "appendices-notabs",
+      "alt": "Certificate rows with an attached file"
+     },
+     {
+      "ul": [
+       "Files can be PDF, JPG or PNG, up to 5 MB each and 10 MB together.",
+       "Password-protected or damaged PDFs are refused.",
+       "Attached files are added behind the Appendices PDF. Their links are saved in the <b>Log and Notification</b> tab of the Google Sheet.",
+       "Anything left empty prints as a blank line to fill in by hand. Signatures are always done by hand."
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Enter the review and approval names",
+    "blocks": [
+     {
+      "ol": [
+       "Open the <b>Review and Approval</b> tab.",
+       "Enter the name and designation for <b>Prepared By</b> (Essae), <b>Reviewed By</b> and <b>Approved By</b> (customer).",
+       "If OQ or PQ needs different names, enter them in the <b>OQ</b> or <b>PQ</b> tab. Names left empty there are taken from <b>Review and Approval</b>."
+      ]
+     },
+     {
+      "img": "approval",
+      "alt": "Review and Approval tab"
+     }
+    ]
+   },
+   {
+    "title": "Download a draft copy",
+    "blocks": [
+     {
+      "p": "Use the draft to show the customer all six documents before the final issue. It is marked “Specimen”."
+     },
+     {
+      "ol": [
+       "Open the <b>Draft</b> tab and press <b>Download Draft Copy</b>.",
+       "Wait a minute or two and keep the page open.",
+       "Ask the customer to write remarks and sign on the last page."
+      ]
+     },
+     {
+      "img": "draft-notabs",
+      "alt": "Draft tab"
+     },
+     {
+      "p": "HO drafts also include the files attached in <b>Appendices</b>."
+     }
+    ]
+   },
+   {
+    "title": "Generate the documents",
+    "blocks": [
+     {
+      "ol": [
+       "Under <b>Select Documents to Generate</b>, select the documents you need: <b>DQ</b>, <b>IQ</b>, <b>OQ</b>, <b>PQ</b>, <b>Introduction</b> or <b>Appendices</b>.",
+       "Under <b>Pages to export</b>, choose for each document: <b>All pages</b>, <b>From - to</b> or <b>Single page</b>. Then enter the page numbers.",
+       "Press <b>Download Selected</b> and wait until “Documents Saved Successfully” appears.",
+       "Open the downloaded file and check it. One document downloads as a PDF, and two or more as a ZIP file."
+      ]
+     },
+     {
+      "img": "HO-select",
+      "alt": "Selecting documents"
+     },
+     {
+      "note": "In the Android app, a share screen opens. Choose where to save or send the file."
+     }
+    ]
+   },
+   {
+    "title": "Email the documents",
+    "blocks": [
+     {
+      "ol": [
+       "After the download, check the address in <b>To</b>. You can enter up to 5 addresses, separated by commas.",
+       "Check the subject and message, then press <b>Review Email</b>.",
+       "Check the details once more and press <b>Send Now</b>."
+      ]
+     },
+     {
+      "img": "email-confirm",
+      "alt": "Last check before sending (example)"
+     },
+     {
+      "note": "An email cannot be called back. Check the address and the documents before you press <b>Send Now</b>."
+     }
+    ]
+   },
+   {
+    "title": "Add or block users",
+    "blocks": [
+     {
+      "ol": [
+       "Press <b>Users</b> at the top right.",
+       "Choose <b>BU</b>, <b>MFG QA</b> or <b>MFG Production</b>.",
+       "Enter the name and mail ID. A password is optional and needs at least 8 characters.",
+       "Press <b>Add User</b>. The person can log in straight away with an OTP.",
+       "To stop a user you added, find them under <b>Current Users</b> and press <b>Block</b>. Press <b>Unblock</b> to allow them again."
+      ]
+     },
+     {
+      "img": "HO-users",
+      "alt": "Adding a user"
+     },
+     {
+      "p": "More settings are in the <b>Users</b> tab of the Google Sheet:"
+     },
+     {
+      "head": [
+       "Column",
+       "Use"
+      ],
+      "rows": [
+       [
+        "DQ to Appendices, Draft",
+        "<b>Yes</b> or <b>No</b> for each document the user may generate"
+       ],
+       [
+        "Skip OTP",
+        "<b>Yes</b> lets the user log in without an OTP. Use it only when necessary, because it makes the login less secure."
+       ],
+       [
+        "Active",
+        "<b>No</b> blocks the user"
+       ],
+       [
+        "Password",
+        "Type a new password of at least 8 characters. The cell then shows “Set”."
+       ]
+      ]
+     },
+     {
+      "note": "HO users cannot be added or changed here. They are kept in the portal’s script."
+     }
+    ]
+   },
+   {
+    "title": "Keep the Google Sheet up to date",
+    "blocks": [
+     {
+      "head": [
+       "Tab",
+       "What HO does"
+      ],
+      "rows": [
+       [
+        "Invoice Details",
+        "Add one row for each machine: invoice number, machine number, FG code, accessory codes and customer name. Do not change the column titles."
+       ],
+       [
+        "Log and Notification",
+        "Check the attached certificates and open their links. The tab appears after the first attachment."
+       ],
+       [
+        "Users",
+        "Set rights and block users"
+       ]
+      ]
+     },
+     {
+      "note": "Share the Google Sheet only with people who need to maintain it."
+     }
+    ]
+   },
+   {
+    "title": "Finish",
+    "blocks": [
+     {
+      "ol": [
+       "Press <b>Start New Entry</b> for the next machine. This logs you out, so log in again.",
+       "If you have finished, open your account at the top right and press <b>Logout</b>."
+      ]
+     },
+     {
+      "note": "Everything typed on the page is cleared when you log out. Download all the documents you need first."
+     }
+    ]
+   }
+  ],
+  "trouble": [
+   [
+    "No OTP mail arrives",
+    "Check the spam folder. Wait a minute, then press <b>Resend OTP</b>. After 6 requests, wait an hour or use your password."
+   ],
+   [
+    "“Too many wrong attempts”",
+    "Ask for a new OTP. With a password, wait 15 minutes or log in using OTP."
+   ],
+   [
+    "“This account must use … Login”",
+    "Choose the login type named in the message."
+   ],
+   [
+    "“No account found for this mail ID”",
+    "Check the spelling. If it is correct, the account is not set up for HO Login. Contact the portal administrator."
+   ],
+   [
+    "“Check the FG Code”",
+    "Enter 8 to 18 characters, without spaces."
+   ],
+   [
+    "“Your session has expired”",
+    "Log in again. A login lasts up to 6 hours."
+   ],
+   [
+    "Invoice “is not in the Invoice Details tab”",
+    "Check the number. If it is correct, add it to that tab, or enter the details by hand."
+   ],
+   [
+    "A file is refused",
+    "Use a PDF, JPG or PNG under 5 MB that has no password."
+   ],
+   [
+    "“Choose pages from 1 to …”",
+    "The document has fewer pages than you entered. Enter a number within that range."
+   ]
+  ]
+ }
+}

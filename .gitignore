@@ -22,3 +22,12 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+.vercel
+.env*
+
+# Apps Script backend: contains user passwords, repo is public
+Google/
+
+# Built Android apps
+*.apk
