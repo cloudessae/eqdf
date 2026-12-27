@@ -1,9 +1,10 @@
-import { Fragment, Suspense, lazy, useLayoutEffect, useState } from 'react';
+import { Fragment, useLayoutEffect, useState } from 'react';
 import { Capacitor } from '@capacitor/core';
 import { Filesystem, Directory } from '@capacitor/filesystem';
 import { Share } from '@capacitor/share';
 import AccountMenu from './AccountMenu';
 import AppendicesFields from './AppendicesFields';
+import HelpPage from './HelpPage';
 import InvoiceLookup from './InvoiceLookup';
 import PageChoice from './PageChoice';
 import PasswordPage from './PasswordPage';
@@ -14,16 +15,6 @@ import { useInstall } from './install';
 import { addAttachments, sortedAttachments, toBase64 } from './attachments';
 import { ALL_PAGES, extractPages, pageRange, pagesName } from './pages';
 import { savedTheme } from './themes';
-
-// Loaded when Help is opened. If that fails, the entries on the form must not be lost.
-const HelpPage = lazy(() => import('./HelpPage').catch(() => ({ default: HelpUnavailable })));
-const HelpUnavailable = ({ onBack }) => (
-  <main className="max-w-md mx-auto px-4 py-6 md:py-10">
-    <Section title="Help could not be loaded" note="Check your internet connection. If it still does not open, reload the page after you have downloaded your documents.">
-      <button type="button" onClick={onBack} className={primaryButton}>Back</button>
-    </Section>
-  </main>
-);
 
 const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbwklIql4P0YU24uXOPMQnpSCxwCARCR_eZ-ZfM5OOzhWfcUpjS32gwOmcjkyiV4-cY6GQ/exec'; // <-- Update this!
 
@@ -638,9 +629,7 @@ export default function App() {
     return (
       <div className="min-h-screen bg-page text-ink">
         {header}
-        <Suspense fallback={<p className="text-sm text-muted text-center py-10">Loading help...</p>}>
-          <HelpPage login={loginType} saveFile={saveToDevice} onBack={() => { setView(helpReturn); window.scrollTo(0, 0); }} />
-        </Suspense>
+        <HelpPage login={loginType} saveFile={saveToDevice} onBack={() => { setView(helpReturn); window.scrollTo(0, 0); }} />
       </div>
     );
   }
