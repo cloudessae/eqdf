@@ -1,7 +1,7 @@
 {
  "BU": {
   "need": [
-   "FG Code and serial number of the machine",
+   "Invoice number, or the FG Code and serial number",
    "Customer and installation address",
    "Purchase order and quotation numbers",
    "Site temperature and humidity",
@@ -34,11 +34,30 @@
     ]
    },
    {
+    "title": "Get the machine from the invoice",
+    "blocks": [
+     {
+      "ol": [
+       "In <b>Customer Data</b>, enter the <b>Invoice Number</b> and press <b>Get Details</b>. This is optional.",
+       "If the invoice has several machines, choose the right one from the list.",
+       "Check the FG Code, Serial Number and Customer Name that are filled in. Correct them if needed.",
+       "Enter the <b>Equipment ID</b>."
+      ]
+     },
+     {
+      "img": "BU-invoice",
+      "alt": "Details filled in from the invoice number"
+     },
+     {
+      "note": "If there is no invoice number or it is not found, enter the FG Code and Serial Number by hand. The FG Code must be 8 to 18 characters, without spaces."
+     }
+    ]
+   },
+   {
     "title": "Enter the customer and installation details",
     "blocks": [
      {
       "ol": [
-       "In <b>Product Details</b>, enter the <b>FG Code</b>, <b>Serial Number</b> and <b>Equipment ID</b>.",
        "In <b>Customer Details</b>, enter the name, mail ID, phone numbers and address.",
        "In <b>Installation Location Details</b>, tick <b>Same as customer details</b> if the machine is installed at the same address. Otherwise enter the installation address.",
        "Enter the <b>Department / Room</b>."
@@ -46,7 +65,7 @@
      },
      {
       "img": "BU-customer",
-      "alt": "Customer Data tab"
+      "alt": "Customer Details"
      },
      {
       "img": "install",
@@ -197,6 +216,10 @@
    [
     "“Your session has expired”",
     "Log in again. A login lasts up to 6 hours."
+   ],
+   [
+    "Invoice “is not in the Invoice Details tab”",
+    "Check the number. If it is correct, ask HO to add it, or enter the details by hand."
    ]
   ]
  },
@@ -238,7 +261,7 @@
     "blocks": [
      {
       "ol": [
-       "In <b>Customer Data</b>, enter the <b>Invoice Number</b> and press <b>Get Details</b>.",
+       "In <b>Customer Data</b>, enter the <b>Invoice Number</b> and press <b>Get Details</b>. This is optional.",
        "If the invoice has several machines, choose the right one from the list.",
        "Check the FG Code, Serial Number and Customer Name that are filled in. Correct them if needed.",
        "Enter the <b>Equipment ID</b>."
@@ -253,7 +276,7 @@
       "alt": "An invoice with more than one machine"
      },
      {
-      "note": "If the invoice is not found, enter the FG Code and Serial Number by hand. The FG Code must be 8 to 18 characters, without spaces."
+      "note": "If there is no invoice number or it is not found, enter the FG Code and Serial Number by hand. The FG Code must be 8 to 18 characters, without spaces."
      }
     ]
    },
@@ -443,7 +466,7 @@
     "blocks": [
      {
       "ol": [
-       "In <b>Customer Data</b>, enter the <b>Invoice Number</b> and press <b>Get Details</b>.",
+       "In <b>Customer Data</b>, enter the <b>Invoice Number</b> and press <b>Get Details</b>. This is optional.",
        "If the invoice has several machines, choose the right one from the list.",
        "Check the FG Code, Serial Number and Customer Name that are filled in. Correct them if needed.",
        "Enter the <b>Equipment ID</b>."
@@ -454,7 +477,7 @@
       "alt": "Details filled in from the invoice number"
      },
      {
-      "note": "If the invoice is not found, enter the FG Code and Serial Number by hand. The FG Code must be 8 to 18 characters, without spaces."
+      "note": "If there is no invoice number or it is not found, enter the FG Code and Serial Number by hand. The FG Code must be 8 to 18 characters, without spaces."
      }
     ]
    },

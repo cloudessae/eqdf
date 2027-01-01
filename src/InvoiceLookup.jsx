@@ -30,7 +30,7 @@ export default function InvoiceLookup({ value, onChange, request, onFound, disab
   return (
     <div className="mb-5 pb-5 border-b border-line">
       <div className="flex flex-col md:flex-row md:items-end gap-3">
-        <Field label="Invoice Number" name="invoiceNumber" value={value} disabled={disabled || state.busy} maxLength="60" className="grow md:max-w-sm"
+        <Field label="Invoice Number (optional)" name="invoiceNumber" value={value} disabled={disabled || state.busy} maxLength="60" className="grow md:max-w-sm"
           onChange={(e) => { setMachines([]); setState({ busy: false, type: '', text: '' }); onChange(e); }}
           onKeyDown={(e) => { if (e.key === 'Enter') { e.preventDefault(); find(); } }} />
         <button type="button" onClick={find} disabled={disabled || state.busy} className={`${secondaryButton} md:w-auto !py-2.5`}>Get Details</button>

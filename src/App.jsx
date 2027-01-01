@@ -787,7 +787,7 @@ export default function App() {
           {tab === 'Customer Data' && (
             <>
               <Section title="Product Details" note="Used in every document.">
-                {!LOGIN_ROLES.BU.includes(userRole) && <InvoiceLookup value={formData.invoiceNumber} onChange={handleFormChange} request={request} onFound={fillFromInvoice} disabled={isLoading} />}
+                <InvoiceLookup value={formData.invoiceNumber} onChange={handleFormChange} request={request} onFound={fillFromInvoice} disabled={isLoading} />
                 <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
                   {field('FG Code', 'fgcode')}
                   {field('Serial Number', 'serialNumber')}
